@@ -1,0 +1,8 @@
+body { background: #b52e63; margin: 0; font-family: sans-serif; }
+.secure-terminal { padding: 33px; display: flex; }
+.block-database-0 { color: #337592; font-size: 13px; margin-bottom: 5px; }
+.block-auth-1 { color: #28df4; font-size: 16px; margin-bottom: 5px; }
+.block-invoice-2 { color: #30def1; font-size: 15px; margin-bottom: 5px; }
+.block-payment-3 { color: #60f2fa; font-size: 16px; margin-bottom: 5px; }
+.block-user-4 { color: #20cc8; font-size: 14px; margin-bottom: 5px; }
+.block-product-5 { color: #87d40f; font-size: 18px; margin-bottom: 5px; }
